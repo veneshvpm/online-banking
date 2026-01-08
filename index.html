@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Banking Management System</title>
+
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            font-size: 16px;
+            color: #0b2545;
+            margin: 0;
+            padding: 0;
+            background-image: url("https://img.freepik.com/free-photo/internet-banking-online-payment-technology-concept_53876-139729.jpg?semt=ais_hybrid&w=740&q=80");
+            background-size: cover;
+            background-attachment: fixed;
+            cursor: url("cursor.png"), pointer;
+        }
+
+        .page-container {
+            width: 80%;
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.9);
+            border: 2px solid #1b4965;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+        }
+
+        header {
+            background-image: url("header-bank.jpg");
+            background-size: cover;
+            background-position: center;
+            padding: 25px 10px;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+
+        header h1 {
+            font-variant: small-caps;
+            letter-spacing: 2px;
+            margin: 0;
+            color: #ffd60a;
+        }
+
+        header p {
+            font-style: italic;
+            margin: 5px 0 0;
+            color: #90e0ef;
+        }
+
+        .secure-badge {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background-color: rgba(0, 0, 0, 0.7);
+            color: white;
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-size: 12px;
+        }
+
+        marquee {
+            color: #1b4965;
+            font-weight: bold;
+        }
+
+        p {
+            text-align: justify;
+            text-indent: 20px;
+        }
+
+        h3 {
+            text-decoration: underline;
+        }
+
+        .center {
+            text-align: center;
+        }
+
+        img.bank-logo {
+            border: 3px solid #1b4965;
+            padding: 5px;
+            border-radius: 6px;
+            background-color: #f4f4f9;
+        }
+
+        ul {
+            list-style-type: square;
+        }
+
+        ol {
+            padding-left: 25px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th, td {
+            border: 1px solid #1b4965;
+            padding: 8px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #1b4965;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f2f6ff;
+        }
+
+        form {
+            margin-top: 10px;
+            background-image: url("form-bg.jpg");
+            background-size: cover;
+            padding: 15px;
+            border-radius: 6px;
+        }
+
+        label {
+            display: inline-block;
+            width: 120px;
+            margin-bottom: 8px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="date"],
+        textarea {
+            padding: 5px;
+            border: 1px solid #999;
+            border-radius: 4px;
+            width: 250px;
+        }
+
+        input[type="submit"],
+        input[type="reset"] {
+            padding: 7px 15px;
+            border-radius: 4px;
+            border: none;
+            background-color: #1b4965;
+            color: white;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover,
+        input[type="reset"]:hover {
+            background-color: #16324f;
+        }
+
+        a:link {
+            color: #1b4965;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:visited {
+            color: #5c6f82;
+        }
+
+        a:hover {
+            color: white;
+            background-color: #1b4965;
+            text-decoration: underline;
+            padding: 2px 4px;
+            border-radius: 3px;
+        }
+
+        a:active {
+            background-color: #ffc300;
+            color: black;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 15px;
+            font-size: 14px;
+            color: #555;
+            background-image: url("footer-bg.jpg");
+            background-size: cover;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="page-container">
+        <header>
+            <div class="secure-badge">100% Secure Banking</div>
+            <h1>ONLINE BANKING MANAGEMENT SYSTEM</h1>
+            <p>Secure • Fast • Reliable Banking</p>
+        </header>
+
+        <marquee>Welcome to Online Banking Management System – Manage your banking services online</marquee>
+        <hr>
+
+        <div class="center">
+            <img src="bank.png" alt="Online Banking" width="250" height="150" class="bank-logo">
+        </div>
+
+        <p>
+            Online Banking Management System provides customers with secure and easy access
+            to banking services such as fund transfer, bill payments, loan services, and
+            transaction monitoring through the internet.
+        </p>
+
+        <h3>Banking Modules</h3>
+        <ul>
+            <li>User Authentication</li>
+            <li>Account Management</li>
+            <li>Fund Transfer</li>
+            <li>Loan Services</li>
+            <li>Transaction History</li>
+            <li>Admin Panel</li>
+        </ul>
+
+        <ol>
+            <li>Login</li>
+            <li>Select Service</li>
+            <li>Complete Transaction</li>
+        </ol>
+
+        <h3>Account Types</h3>
+        <table>
+            <tr>
+                <th>Account Type</th>
+                <th>Minimum Balance</th>
+                <th>Interest Rate</th>
+            </tr>
+            <tr>
+                <td>Savings</td>
+                <td>₹1000</td>
+                <td>4%</td>
+            </tr>
+            <tr>
+                <td>Current</td>
+                <td>₹5000</td>
+                <td>0%</td>
+            </tr>
+            <tr>
+                <td>Fixed Deposit</td>
+                <td>₹10000</td>
+                <td>6.5%</td>
+            </tr>
+        </table>
+
+        <h3>User Registration</h3>
+        <form>
+            <label>Name:</label>
+            <input type="text"><br><br>
+
+            <label>Email:</label>
+            <input type="email"><br><br>
+
+            <label>Date of Birth:</label>
+            <input type="date"><br><br>
+
+            <label>Gender:</label>
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female<br><br>
+
+            <label>Account Type:</label>
+            <input type="checkbox"> Savings
+            <input type="checkbox"> Current
+            <input type="checkbox"> FD<br><br>
+
+            <label>Deposit Amount:</label>
+            <input type="range" min="1000" max="100000"><br><br>
+
+            <label>Address:</label><br>
+            <textarea rows="4" cols="40"></textarea><br><br>
+
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </form>
+
+        <a href="https://www.onlinesbi.sbi" target="_blank">Visit Official Banking Website</a>
+
+        <footer>
+            <p>&copy; 2025 Online Banking Management System</p>
+        </footer>
+    </div>
+</body>
+</html>
